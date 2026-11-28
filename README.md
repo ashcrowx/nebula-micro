@@ -1,2 +1,5 @@
 # nebula-micro
-Lightweight Clojure utilities and helpers (nebula-micro)
+
+Lightweight `Clojure` utilities maintained by @ashcrowx.
+
+- Focus: Writing modular backend services and self-contained microservices.
